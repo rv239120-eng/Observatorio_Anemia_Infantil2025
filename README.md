@@ -1,94 +1,104 @@
 # Observatorio Nacional de Anemia Infantil en el Perú
 
-### Análisis estadístico y visualización de indicadores de anemia infantil – ENDES 2025
+### Análisis estadístico y visualización interactiva de indicadores de anemia infantil – ENDES 2025
 
-## Descripción del proyecto
+---
 
-El Observatorio Nacional de Anemia Infantil en el Perú es un proyecto desarrollado en R y Shiny que permite explorar y visualizar indicadores relacionados con la anemia infantil a partir de información de la Encuesta Demográfica y de Salud Familiar (ENDES) 2025.
+## 1. Descripción del proyecto
 
-El proyecto busca facilitar la interpretación de información estadística mediante un dashboard interactivo, gráficos y herramientas de análisis.
+El **Observatorio Nacional de Anemia Infantil en el Perú** es un proyecto desarrollado en R y Shiny que permite explorar, analizar y visualizar indicadores relacionados con la anemia infantil a partir de información de la Encuesta Demográfica y de Salud Familiar (ENDES) 2025.
 
-## Objetivos
+Su propósito es transformar información estadística en visualizaciones interactivas que faciliten la exploración de indicadores, la identificación de patrones y la interpretación de esta problemática de salud pública.
+
+## 2. Objetivos
 
 - Analizar indicadores de anemia infantil en el Perú.
-- Explorar la distribución de la anemia según características demográficas.
-- Presentar información estadística mediante visualizaciones interactivas.
-- Facilitar la interpretación de los resultados para apoyar el análisis de la problemática.
+- Explorar su distribución según características demográficas y geográficas.
+- Presentar información estadística mediante gráficos y tablas interactivas.
+- Facilitar la interpretación de resultados para el análisis de la problemática.
 
-## Tecnologías utilizadas
+## 3. Características del Observatorio
 
-- R
-- RStudio
-- Shiny
-- tidyverse
-- ggplot2
-- Plotly
-- DT
+La aplicación Shiny integra herramientas de visualización y análisis estadístico para explorar diferentes dimensiones de la anemia infantil.
 
-## Estructura del proyecto
+Entre sus componentes se encuentran:
+
+- Indicadores generales.
+- Análisis geográfico.
+- Características de la población infantil.
+- Clasificación por niveles de anemia.
+- Análisis estadístico.
+- Consulta de información y metodología.
+
+## 4. Tecnologías utilizadas
+
+| Tecnología | Aplicación |
+|---|---|
+| R | Procesamiento y análisis estadístico |
+| RStudio | Entorno de desarrollo |
+| Shiny | Desarrollo de la aplicación interactiva |
+| tidyverse | Manipulación de datos |
+| ggplot2 | Visualización estadística |
+| Plotly | Gráficos interactivos |
+| DT | Tablas interactivas |
+
+## 5. Estructura del repositorio
 
 ```text
-OBSERVATORIO_ANEMIA_PERU/
+Observatorio_Anemia_Infantil2025/
 │
 ├── dashboard_app/
 │   ├── Actualizando_Observatorio2025.R
 │   └── www/
-│
-├── R/
-│
-├── data/                 # Datos excluidos del repositorio
-│
-├── outputs/              # Resultados excluidos del repositorio
+│       ├── escudo_unica.png
+│       ├── facultad_ciencias.jpg
+│       └── nazca_marca_agua.png
 │
 ├── .gitignore
 └── README.md
 ```
 
-## Aplicación principal
+Los directorios `data/`, `outputs/` y `R/` forman parte de la organización local del proyecto, pero no se distribuyen en este repositorio.
 
-El dashboard se encuentra en:
+## 6. Aplicación principal
+
+El archivo principal de la aplicación es:
 
 `dashboard_app/Actualizando_Observatorio2025.R`
 
-Los recursos gráficos institucionales se encuentran en:
+Los recursos gráficos e institucionales se encuentran en:
 
 `dashboard_app/www/`
 
-## Datos
-
-Los microdatos originales y las bases procesadas de ENDES no se incluyen en este repositorio.
-
-Se excluyen por razones de privacidad, protección de la información y control del tamaño del repositorio.
-
-Para ejecutar la aplicación con sus indicadores completos se requiere disponer de los archivos de datos correspondientes y colocarlos en las rutas esperadas por el código.
-
-## Ejecución
-
-1. Instalar R y RStudio.
-2. Instalar los paquetes requeridos por la aplicación.
-3. Disponer localmente de las bases de datos necesarias.
-4. Abrir el archivo `Actualizando_Observatorio2025.R` desde RStudio.
-5. Ejecutar la aplicación Shiny.
-
-
-### Disponibilidad de los datos
+## 7. Disponibilidad y protección de los datos
 
 Este repositorio contiene el código fuente de la aplicación Shiny del Observatorio Nacional de Anemia Infantil en el Perú.
 
-Por motivos de protección de datos y responsabilidad en el uso de la información, no se incluyen las bases de datos originales ni los archivos de procesamiento (`.csv`, `.rds`).
+Por razones de protección de la información y responsabilidad en su tratamiento, no se incluyen los microdatos originales de ENDES ni las bases procesadas en formatos CSV o RDS.
 
-La aplicación requiere estos archivos externos para ejecutarse con todos sus indicadores. Por ello, al clonar el proyecto, algunas secciones pueden aparecer sin datos hasta disponer de archivos autorizados.
+Estos archivos son recursos externos necesarios para ejecutar la aplicación con todos sus indicadores. Por ello, al clonar el repositorio, algunas secciones pueden aparecer sin información hasta disponer de los archivos correspondientes y autorizados.
 
-El repositorio permite revisar la estructura, programación, componentes visuales y procedimientos estadísticos implementados en el proyecto.
+La publicación del código permite revisar la programación, la estructura de la aplicación, sus componentes visuales y los procedimientos estadísticos implementados, sin distribuir las bases de datos.
 
-## Autor
+## 8. Ejecución local
+
+Para ejecutar la aplicación se requiere:
+
+1. Tener instalado R y RStudio.
+2. Instalar los paquetes utilizados por la aplicación.
+3. Disponer de los archivos de datos necesarios y autorizados.
+4. Mantener los archivos en las rutas esperadas por el código.
+5. Abrir `Actualizando_Observatorio2025.R` desde RStudio.
+6. Ejecutar la aplicación Shiny.
+
+## 9. Autor
 
 **Ricardo Manuel Vargas Quispe**
 
 Estudiante de Estadística  
-Universidad Nacional San Luis Gonzaga de Ica  
+Universidad Nacional San Luis Gonzaga de Ica (UNICA)  
 Ica – Perú, 2026
 
-## Nota
+## 10. Consideraciones
 
-Este proyecto tiene fines académicos y de análisis estadístico. Los resultados deben interpretarse considerando las características metodológicas de la ENDES.
+Este proyecto tiene fines académicos y de análisis estadístico. La interpretación de sus resultados debe considerar las características metodológicas, el diseño muestral y las limitaciones de la ENDES.

@@ -32,7 +32,7 @@ Su propósito es transformar información estadística en visualizaciones intera
 ### Portada principal
 
 <p align="center">
-  <img src="screenshots/portada.png" width="100%" alt="Portada del Observatorio Nacional de Anemia Infantil">
+  <img src="screenshots/portada_observatorio.png" width="100%" alt="Portada del Observatorio Nacional de Anemia Infantil">
 </p>
 
 ### Galería de módulos

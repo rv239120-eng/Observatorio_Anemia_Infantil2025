@@ -2,6 +2,12 @@
 
 ### Análisis estadístico y visualización interactiva de indicadores de anemia infantil – ENDES 2025
 
+<p align="center">
+  <img src="screenshots/portada_observatorio.png"
+       alt="Portada del Observatorio Nacional de Anemia Infantil"
+       width="100%">
+</p>
+
 ---
 
 ## 1. Descripción del proyecto

@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  **Universidad Nacional San Luis Gonzaga de Ica**  
+  <strong>UNIVERSIDAD NACIONAL SAN LUIS GONZAGA DE ICA</strong><br>
   Facultad de Ciencias | Escuela Profesional de Estadística
 </p>
 
